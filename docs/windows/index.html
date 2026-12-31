@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>คำเตือนของ Windows | YRK Office</title>
+<meta name="description" content="ทำไม Windows เตือนตอนเปิดโปรแกรม YRK Office และควรทำอย่างไร">
+<link rel="icon" href="../img/yrk-writer.svg">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปที่เนื้อหา</a>
+<header class="bar"><div class="w"><nav><a class="brand" href="https://office.yrklab.com/"><svg viewBox="100 90 312 312" aria-hidden="true"><defs><linearGradient id="a" gradientUnits="userSpaceOnUse" x1="460" y1="437" x2="376" y2="366"><stop stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs><g transform="translate(-29.88 -16.16) scale(.56)"><g fill="#fff"><path d="M250 253H403Q409 253 413 259L505 388L415 500L244 268Q240 253 250 253Z"/><path d="M415 640L601 476V711Q601 719 593 719H423Q415 719 415 711Z"/></g><path fill="url(#a)" d="M250 253H403Q409 253 413 259L505 388L415 500L244 268Q240 253 250 253Z"/><path fill="#fff" d="M625 253H770Q782 256 776 268L605 470Q600 476 590 485L415 640V490L612 259Q617 253 625 253Z"/></g></svg>YRK Office</a><a class="keep" href="../en/windows/index.html" hreflang="en" lang="en">English</a></nav></div></header>
+<main id="main" class="w doc">
+<h1>ถ้า Windows เตือนตอนเปิดโปรแกรม YRK Office</h1>
+<p>ครั้งแรกที่เปิด YRK Writer, YRK Sheets หรือ YRK Slides ระบบ Windows อาจขึ้นหน้าจอสีน้ำเงิน “Windows ให้การปกป้องพีซีของคุณแล้ว” เพราะโปรแกรมยังใหม่และยังไม่มีลายเซ็นดิจิทัล Windows จึงยังไม่รู้จักผู้เผยแพร่ แต่ละโปรแกรมเป็นคนละไฟล์ คำเตือนจึงอาจขึ้นโปรแกรมละครั้ง</p>
+<div class="brief">
+<h2>สรุปสั้น ๆ</h2>
+<ul>
+<li>คำเตือนนี้ไม่ได้แปลว่าพบไวรัส แต่ก็ไม่ได้ยืนยันว่าไฟล์ปลอดภัย ควรตรวจก่อนว่าไฟล์มาจาก YRK LAB จริง</li>
+<li>คุณไม่ต้องปิดโปรแกรมป้องกันไวรัสหรือ SmartScreen เพื่อใช้โปรแกรมของเรา</li>
+</ul>
+</div>
+<h2>วิธีเปิดโปรแกรม</h2>
+<ol>
+<li>ตรวจว่าคุณดาวน์โหลดไฟล์จากหน้าดาวน์โหลดของ YRK LAB เอง ไม่ใช่ไฟล์ที่คนอื่นส่งต่อมา</li>
+<li>กด <strong>ข้อมูลเพิ่มเติม</strong></li>
+<li>กด <strong>ยืนยันการเรียกใช้</strong></li>
+</ol>
+<p>ถ้าไม่แน่ใจว่าไฟล์มาจากไหน ให้กด <strong>ไม่ต้องเรียกใช้</strong> แล้วลบไฟล์นั้น</p>
+<h2>วิธีตรวจว่าไฟล์ไม่ถูกแก้ไข</h2>
+<p>เปิด PowerShell ในโฟลเดอร์ที่มีไฟล์ ZIP แล้วพิมพ์ <code>Get-FileHash</code> เว้นวรรค ตามด้วยชื่อไฟล์ รหัสที่ได้ต้องตรงทุกตัวอักษรกับรหัส SHA-256 ของโปรแกรมนั้นในหน้าดาวน์โหลด ถ้าไม่ตรง อย่าเปิดไฟล์</p>
+<h2>ถ้าโปรแกรมป้องกันไวรัสแจ้งชื่อไวรัส</h2>
+<p>ให้หยุดใช้ไฟล์นั้น แล้วแจ้งเราที่ <a href="mailto:support@yrklab.com">support@yrklab.com</a></p>
+</main>
+<footer><div class="w"><p>ชื่อ YRK, YRK LAB, YRK Office, YRK Writer, YRK Sheets, YRK Slides โลโก้ และไอคอนเป็นของ YRK LAB</p><p lang="en">© 2026 Yannakorn Rujikornsupavit (YRK LAB)</p></div></footer>
+</body>
+</html>

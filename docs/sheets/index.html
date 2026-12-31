@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YRK Sheets | YRK Office</title>
+<meta name="description" content="โปรแกรมตารางคำนวณฟรีบน Windows ใช้ปี พ.ศ. และ BAHTTEXT ได้ เปิดและบันทึก XLSX">
+<link rel="alternate" hreflang="th" href="https://office.yrklab.com/sheets/">
+<link rel="alternate" hreflang="en" href="https://office.yrklab.com/en/sheets/">
+<link rel="canonical" href="https://office.yrklab.com/sheets/">
+<meta property="og:title" content="YRK Sheets | YRK Office">
+<meta property="og:description" content="โปรแกรมตารางคำนวณฟรีบน Windows ใช้ปี พ.ศ. และ BAHTTEXT ได้ เปิดและบันทึก XLSX">
+<meta property="og:image" content="https://office.yrklab.com/img/win-sheets.jpg">
+<link rel="icon" href="../img/yrk-sheets.svg">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<a class="skip" href="#main">ข้ามไปที่เนื้อหา</a>
+<div data-app="sheets">
+<header class="a-hero"><div class="w">
+<nav aria-label="เมนูหลัก"><a class="brand" href="#"><svg viewBox="100 90 312 312" aria-hidden="true"><defs><linearGradient id="a" gradientUnits="userSpaceOnUse" x1="460" y1="437" x2="376" y2="366"><stop stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs><g transform="translate(-29.88 -16.16) scale(.56)"><g fill="#fff"><path d="M250 253H403Q409 253 413 259L505 388L415 500L244 268Q240 253 250 253Z"/><path d="M415 640L601 476V711Q601 719 593 719H423Q415 719 415 711Z"/></g><path fill="url(#a)" d="M250 253H403Q409 253 413 259L505 388L415 500L244 268Q240 253 250 253Z"/><path fill="#fff" d="M625 253H770Q782 256 776 268L605 470Q600 476 590 485L415 640V490L612 259Q617 253 625 253Z"/></g></svg>YRK Sheets</a><a class="sw" href="../writer/">Writer</a><a class="sw" href="../sheets/" aria-current="page">Sheets</a><a class="sw" href="../slides/">Slides</a><a class="lang" href="../en/sheets/" hreflang="en" lang="en">English</a><a class="keep" href="../">YRK Office</a></nav>
+<div class="a-top"><div class="say"><h1><span>ตารางคำนวณ</span> <span>ที่รู้จักเงินบาท</span><span>และปี พ.ศ.</span></h1><p>ทำบัญชี รายการสินค้า และสรุปยอด เปิดไฟล์ Excel เดิมมาทำต่อได้</p><a class="btn" href="#download">ดาวน์โหลดฟรี</a><small>รุ่นเบต้า 0.9.0 สำหรับ Windows 64 บิต<br>ไฟล์ ZIP 32 MB แตกไฟล์แล้วใช้ได้เลย ไม่ต้องติดตั้ง</small></div>
+<div class="a-desk" aria-hidden="true"><div class="paper p-sheets"><img src="../img/doc-sheet.jpg" width="844" height="510" alt=""></div></div></div>
+</div></header>
+<main id="main">
+<section class="band"><div class="w"><h2>อ่านจำนวนเงินเป็นตัวหนังสือให้</h2><p class="lead">ใบเสนอราคาและใบเสร็จมักต้องมีจำนวนเงินเป็นตัวหนังสือ สูตร BAHTTEXT เขียนให้และเปลี่ยนตามตัวเลขเสมอ ลองแก้ตัวเลขดูได้</p>
+<div class="baht"><label for="amt">จำนวนเงิน (บาท)</label><input id="amt" inputmode="decimal" autocomplete="off" maxlength="18" value="34,924.80"><p class="fx">=BAHTTEXT(<span id="amt2">34924.80</span>)</p><output id="bt" for="amt">สามหมื่นสี่พันเก้าร้อยยี่สิบสี่บาทแปดสิบสตางค์</output></div></div></section>
+<section class="band full"><div class="w"><div class="two"><h2><span>บัญชีทั้งปีและกราฟ</span> <span>อยู่ในแผ่นเดียว</span></h2><p class="lead">เรียง กรอง สรุปด้วย PivotTable แล้วแทรกแผนภูมิข้างตาราง เสร็จแล้วส่งต่อเป็น XLSX หรือ PDF</p></div>
+<figure class="win"><img src="../img/win-sheets.jpg" width="1740" height="1048" loading="lazy" alt="หน้าจอ YRK Sheets แสดงบัญชีรายรับรายจ่าย 12 เดือนและแผนภูมิแท่ง"></figure></div></section>
+<section class="band"><div class="w side"><div><h2>พิมพ์ปี พ.ศ. แล้วได้วันที่จริง</h2><p class="lead">ตั้งภูมิภาคเป็นไทย แล้วพิมพ์ปี พ.ศ. ให้ครบสี่หลัก โปรแกรมใช้เป็นวันที่ได้ทันที จึงเรียงลำดับและหาจำนวนวันได้ถูกต้อง ไฟล์ CSV ที่ใช้ปี พ.ศ. ก็เปิดได้</p></div>
+<div class="p-sheets"><table class="grid"><tr><th></th><th>A</th><th>B</th></tr><tr><th>1</th><td>เริ่มสัญญา</td><td>1/1/2569</td></tr><tr><th>2</th><td>สิ้นสุดสัญญา</td><td>31/12/2569</td></tr><tr><th>3</th><td>จำนวนวัน</td><td class="on">364</td></tr></table></div></div></section>
+<section class="band"><div class="w spec"><div><h2>รายละเอียดของรุ่น 0.9.0</h2><dl class="facts wide"><div><dt>คำนวณ</dt><dd>สูตรที่ใช้บ่อย เช่น SUM, IF, XLOOKUP, FILTER และ BAHTTEXT</dd></div><div><dt>จัดการข้อมูล</dt><dd>ตัวกรอง เรียงลำดับแบบไทย ตรวจสอบข้อมูล PivotTable และจัดรูปแบบตามเงื่อนไข</dd></div><div><dt>เปิดไฟล์</dt><dd>XLSX, XLSM, XLS, XLSB, ODS, CSV และ TSV</dd></div><div><dt>บันทึกเป็น</dt><dd>XLSX, CSV, HTML และ PDF</dd></div></dl></div><div class="limits"><h3>ที่ยังทำไม่ได้</h3><ul><li>แมโครในไฟล์ไม่ทำงาน</li><li>ตั้งรหัสผ่านตอนบันทึกไม่ได้</li><li>ไฟล์ XLS, XLSB และ ODS เปิดได้ แต่ต้องบันทึกเป็นชนิดอื่น</li></ul></div></div></section>
+<section class="band tint" id="download"><div class="w"><h2>ดาวน์โหลด YRK Sheets</h2><p class="lead">รุ่นเบต้าใช้ได้ครบทุกความสามารถและไม่หมดอายุ แต่ยังอาจเจอจุดที่ต้องแก้ เก็บไฟล์ต้นฉบับไว้เสมอ และ<a href="mailto:support@yrklab.com">บอกเราเมื่อเจอปัญหา</a></p><article class="dl"><h3><img src="../img/yrk-sheets.svg" alt="">รุ่นเบต้า 0.9.0 <span style="font-weight:400">32 MB</span></h3><a class="btn get" href="https://github.com/YR-KEN426/yrk-office-release/releases/download/sheets-v0.9.0/YRKSheets-0.9.0-windows-x64-portable.zip">ดาวน์โหลด ZIP</a><p>YRKSheets-0.9.0-windows-x64-portable.zip<br>SHA-256 <code>28e265b88bcbac699a9df3f26734af6be75b802d28e6a8b1770b657b0490c744</code></p></article>
+<div class="steps"><div><h3>เปิดใช้ครั้งแรก</h3><ol><li>คลิกขวาที่ไฟล์ ZIP แล้วเลือก "แยกทั้งหมด"</li><li>เปิดโฟลเดอร์ที่แยกออกมา แล้วดับเบิลคลิก YRKSheets.exe</li><li>กด F1 เมื่อต้องการดูคู่มือภาษาไทย</li></ol><p class="note">ไม่ต้องติดตั้งและไม่ต้องใช้สิทธิ์ผู้ดูแลเครื่อง</p></div>
+<div><h3>Windows อาจขึ้นกล่องเตือน</h3><p style="margin-top:12px">โปรแกรมยังใหม่และยังไม่มีลายเซ็นดิจิทัล Windows จึงยังไม่รู้จักผู้เผยแพร่ ตรวจให้แน่ใจก่อนว่าไฟล์มาจากหน้านี้ แล้ว<a href="../windows/">ดูวิธีตรวจและวิธีเปิด</a></p></div></div></div></section>
+</main></div>
+<footer><div class="w"><a href="../privacy/">นโยบายความเป็นส่วนตัว</a><a href="../windows/">คำเตือนของ Windows</a><a href="https://yrklab.com/#maker">เรื่องของผู้พัฒนา</a><a href="https://pdf.yrklab.com/">YRK PDF</a><a href="mailto:support@yrklab.com">support@yrklab.com</a>
+<p>YRK Office พัฒนาต่อจากโครงการโอเพนซอร์ส <a style="margin:0;padding:0;display:inline" href="https://github.com/storytold">WordCraft, GridCraft และ DeckCraft ของ storytold</a> สัญญาอนุญาตฉบับเต็มอยู่ในโฟลเดอร์ licenses ของแต่ละโปรแกรม</p>
+<p>Microsoft, Windows, Word, Excel และ PowerPoint เป็นเครื่องหมายการค้าของกลุ่มบริษัท Microsoft เอกสารในหน้านี้เป็นตัวอย่างสมมุติ</p>
+<p>© 2026 Yannakorn Rujikornsupavit (YRK LAB)</p></div></footer>
+
+<script>{
+const D=['ศูนย์','หนึ่ง','สอง','สาม','สี่','ห้า','หก','เจ็ด','แปด','เก้า'],P=['','สิบ','ร้อย','พัน','หมื่น','แสน'];
+const six=(s,more)=>[...s].map((c,i)=>{const p=s.length-1-i,n=+c;if(!n)return'';if(p===1)return(n===1?'':n===2?'ยี่':D[n])+'สิบ';if(p===0&&n===1&&(more||s.length>1&&+s.slice(0,-1)))return'เอ็ด';return D[n]+P[p]}).join('');
+const read=s=>{s=s.replace(/^0+/,'');if(!s)return'';const hi=s.slice(0,-6);return(hi?read(hi)+'ล้าน':'')+six(s.slice(-6),!!hi)};
+const baht=v=>{const [a,b='']=v.split('.'),st=(b+'00').slice(0,2),w=read(a),t=read(st);return w||t?(w?w+'บาท':'')+(t?t+'สตางค์':'ถ้วน'):'ศูนย์บาทถ้วน'};
+window.baht=baht;const $=i=>document.getElementById(i);
+$('amt').addEventListener('input',e=>{const v=e.target.value.replace(/[,\s]/g,''),ok=/^\d{1,12}(\.\d{0,2})?$/.test(v);$('amt2').textContent=ok?v:'…';$('bt').textContent=ok?baht(v):'พิมพ์ตัวเลขไม่เกิน 12 หลัก ทศนิยมไม่เกิน 2 ตำแหน่ง'});
+$('amt').addEventListener('blur',e=>{const v=e.target.value.replace(/[,\s]/g,'');if(/^\d{1,12}(\.\d{0,2})?$/.test(v)){const [a,b]=v.split('.');e.target.value=a.replace(/\B(?=(\d{3})+$)/g,',')+(b?'.'+b:'')}});
+}</script>
+</body>
+</html>
