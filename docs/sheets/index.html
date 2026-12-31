@@ -48,5 +48,6 @@ window.baht=baht;const $=i=>document.getElementById(i);
 $('amt').addEventListener('input',e=>{const v=e.target.value.replace(/[,\s]/g,''),ok=/^\d{1,12}(\.\d{0,2})?$/.test(v);$('amt2').textContent=ok?v:'…';$('bt').textContent=ok?baht(v):'พิมพ์ตัวเลขไม่เกิน 12 หลัก ทศนิยมไม่เกิน 2 ตำแหน่ง'});
 $('amt').addEventListener('blur',e=>{const v=e.target.value.replace(/[,\s]/g,'');if(/^\d{1,12}(\.\d{0,2})?$/.test(v)){const [a,b]=v.split('.');e.target.value=a.replace(/\B(?=(\d{3})+$)/g,',')+(b?'.'+b:'')}});
 }</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b2d9238d641f4bda873a30418b1cd43e"}'></script>
 </body>
 </html>
